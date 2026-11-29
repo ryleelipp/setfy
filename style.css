@@ -60,11 +60,27 @@ footer a {
     color 0.12s ease-out;
 }
 
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 0.25rem 1rem;
+}
+
 nav a {
   color: var(--muted);
   text-decoration: none;
   font-size: 0.9rem;
-  margin-left: 1rem;
+  white-space: nowrap;
+}
+
+@media (max-width: 420px) {
+  nav a {
+    font-size: 0.8rem;
+  }
+  header.site img {
+    height: 1.3rem;
+  }
 }
 
 @media (hover: hover) and (pointer: fine) {
